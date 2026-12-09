@@ -2,7 +2,9 @@
 
 공휴일과 주말에 연가를 붙여 가장 길게 이어서 쉴 수 있는 기간을 찾아 주는 ChatGPT 스킬입니다.
 
-*A ChatGPT skill that finds the longest run of days off you can get by adding a few days of annual leave to weekends and Korean public holidays.*
+**ChatGPT dot을 활용합니다.** dot에 요청하면 추천 기간을 받고, 임시공휴일이 새로 지정되는지 dot이 계속 지켜봅니다.
+
+*A ChatGPT skill that finds the longest run of days off you can get by adding a few days of annual leave to weekends and Korean public holidays. Built for ChatGPT dot.*
 
 ![dot에 "2027년에 연가 하루를 써서 가장 길게 쉬는 기간을 찾아 주세요"라고 요청하자 추천 기간 표가 나오고, 항공권 값과 임시공휴일을 계속 지켜보게 하는 모습](docs/demo.gif)
 
